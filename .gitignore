@@ -1,0 +1,16 @@
+# Duplicate archive
+T23.zip
+
+# Personal study guides containing student IDs
+MOSTAFA_GUIDE.md
+PROJECT_GUIDE.md
+
+# Python / IDE
+__pycache__/
+*.py[cod]
+.vscode/
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db

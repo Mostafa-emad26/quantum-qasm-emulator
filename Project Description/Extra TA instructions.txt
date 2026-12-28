@@ -1,0 +1,31 @@
+Project
+Dear Students,
+ 
+Please note the following updates and instructions:
+ 
+1. All upcoming lab materials will be uploaded here in the Labs Folder on this channel from now.
+ 
+2. You will find a Project Folder containing two files:
+
+   - Project Description: Explains the project requirements.
+
+   - Input & Output Examples: Shows the expected format of the input and output.
+ 
+3. Important Implementation Requirement: Whenever you create or update a register or subregister, you must print its new state. This applies to every state change, not just the 'MEASURE' instruction.
+ 
+4. Error Handling: Your program must handle all possible error cases properly. It should not crash or display raw error messages to the user if, for example:
+
+   - An instruction is written incorrectly or has an invalid format.
+
+   - A matrix multiplication is incompatible with the register's dimensions.
+ 
+   Instead, your program should display clear and user-friendly error messages explaining what went wrong.
+ 
+5. You are free to choose any programming language you prefer to implement the project.
+ 
+Deadline: December 3 at 11:00 PM.
+ 
+Please read the project description and follow all the requirements carefully.
+ 
+Good luck!
+ 
